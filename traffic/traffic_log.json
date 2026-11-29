@@ -1,6 +1,6 @@
 {
  "repo": "ghvhn/state-output-decoupling",
- "updated_at": "2026-11-28T14:00:02+00:00",
+ "updated_at": "2026-11-29T14:00:02+00:00",
  "clones_by_day": {
   "2026-06-23": {
    "count": 0,
@@ -633,6 +633,10 @@
   "2026-11-27": {
    "count": 10,
    "uniques": 6
+  },
+  "2026-11-28": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "views_by_day": {
@@ -1267,28 +1271,19 @@
   "2026-11-27": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-11-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "last_window": {
-  "fetched_at": "2026-11-28T14:00:02+00:00",
-  "clones_total": 197,
-  "clones_uniques": 86,
-  "views_total": 2,
-  "views_uniques": 2
+  "fetched_at": "2026-11-29T14:00:02+00:00",
+  "clones_total": 173,
+  "clones_uniques": 77,
+  "views_total": 0,
+  "views_uniques": 0
  },
- "latest_referrers": [
-  {
-   "referrer": "Google",
-   "count": 1,
-   "uniques": 1
-  }
- ],
- "latest_paths": [
-  {
-   "path": "/ghvhn/state-output-decoupling",
-   "title": "Overview",
-   "count": 2,
-   "uniques": 2
-  }
- ]
+ "latest_referrers": [],
+ "latest_paths": []
 }
