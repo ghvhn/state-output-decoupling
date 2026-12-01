@@ -1,6 +1,6 @@
 {
  "repo": "ghvhn/state-output-decoupling",
- "updated_at": "2026-11-30T14:00:02+00:00",
+ "updated_at": "2026-12-01T14:00:02+00:00",
  "clones_by_day": {
   "2026-06-23": {
    "count": 0,
@@ -637,6 +637,14 @@
   "2026-11-28": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-11-29": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-11-30": {
+   "count": 6,
+   "uniques": 5
   }
  },
  "views_by_day": {
@@ -1275,15 +1283,78 @@
   "2026-11-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-11-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-11-30": {
+   "count": 10,
+   "uniques": 1
   }
  },
  "last_window": {
-  "fetched_at": "2026-11-30T14:00:02+00:00",
-  "clones_total": 173,
-  "clones_uniques": 77,
-  "views_total": 0,
-  "views_uniques": 0
+  "fetched_at": "2026-12-01T14:00:02+00:00",
+  "clones_total": 152,
+  "clones_uniques": 68,
+  "views_total": 10,
+  "views_uniques": 1
  },
- "latest_referrers": [],
- "latest_paths": []
+ "latest_referrers": [
+  {
+   "referrer": "github.com",
+   "count": 1,
+   "uniques": 1
+  }
+ ],
+ "latest_paths": [
+  {
+   "path": "/ghvhn/state-output-decoupling",
+   "title": "Overview",
+   "count": 2,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
+   "title": "/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
+   "count": 2,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/blob/1c968b7918cdcf23a9a675d267221797b075722e/traffic/snapshots.jsonl",
+   "title": "/blob/1c968b7918cdcf23a9a675d267221797b075722e/traffic/snapshots.jsonl",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/blob/main/lex",
+   "title": "/blob/main/lex",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/commit/1c968b7918cdcf23a9a675d267221797b075722e",
+   "title": "/commit/1c968b7918cdcf23a9a675d267221797b075722e",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/commit/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5",
+   "title": "/commit/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/tree/1c968b7918cdcf23a9a675d267221797b075722e",
+   "title": "/tree/1c968b7918cdcf23a9a675d267221797b075722e",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/tree/main",
+   "title": "/tree/main",
+   "count": 1,
+   "uniques": 1
+  }
+ ]
 }
