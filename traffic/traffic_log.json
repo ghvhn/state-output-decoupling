@@ -1,6 +1,6 @@
 {
  "repo": "ghvhn/state-output-decoupling",
- "updated_at": "2026-12-11T14:00:02+00:00",
+ "updated_at": "2026-12-12T14:00:02+00:00",
  "clones_by_day": {
   "2026-06-23": {
    "count": 0,
@@ -681,6 +681,14 @@
   "2026-12-09": {
    "count": 4,
    "uniques": 4
+  },
+  "2026-12-10": {
+   "count": 16,
+   "uniques": 10
+  },
+  "2026-12-11": {
+   "count": 17,
+   "uniques": 10
   }
  },
  "views_by_day": {
@@ -1363,14 +1371,22 @@
   "2026-12-09": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 9,
+   "uniques": 2
+  },
+  "2026-12-11": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "last_window": {
-  "fetched_at": "2026-12-11T14:00:02+00:00",
-  "clones_total": 99,
-  "clones_uniques": 52,
-  "views_total": 17,
-  "views_uniques": 4
+  "fetched_at": "2026-12-12T14:00:02+00:00",
+  "clones_total": 106,
+  "clones_uniques": 55,
+  "views_total": 28,
+  "views_uniques": 5
  },
  "latest_referrers": [
   {
@@ -1383,14 +1399,20 @@
   {
    "path": "/ghvhn/state-output-decoupling",
    "title": "Overview",
-   "count": 5,
+   "count": 11,
    "uniques": 4
   },
   {
    "path": "/ghvhn/state-output-decoupling/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
    "title": "/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
+   "count": 3,
+   "uniques": 2
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/pulse",
+   "title": "/pulse",
    "count": 2,
-   "uniques": 1
+   "uniques": 2
   },
   {
    "path": "/ghvhn/state-output-decoupling/activity",
@@ -1411,6 +1433,12 @@
    "uniques": 1
   },
   {
+   "path": "/ghvhn/state-output-decoupling/branches",
+   "title": "/branches",
+   "count": 1,
+   "uniques": 1
+  },
+  {
    "path": "/ghvhn/state-output-decoupling/commit/1c968b7918cdcf23a9a675d267221797b075722e",
    "title": "/commit/1c968b7918cdcf23a9a675d267221797b075722e",
    "count": 1,
@@ -1423,20 +1451,8 @@
    "uniques": 1
   },
   {
-   "path": "/ghvhn/state-output-decoupling/network",
-   "title": "/network",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/pulse",
-   "title": "/pulse",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/releases",
-   "title": "/releases",
+   "path": "/ghvhn/state-output-decoupling/graphs/traffic",
+   "title": "/graphs/traffic",
    "count": 1,
    "uniques": 1
   }
