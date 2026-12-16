@@ -1,6 +1,6 @@
 {
  "repo": "ghvhn/state-output-decoupling",
- "updated_at": "2026-12-15T14:00:02+00:00",
+ "updated_at": "2026-12-16T14:00:01+00:00",
  "clones_by_day": {
   "2026-06-23": {
    "count": 0,
@@ -695,6 +695,14 @@
    "uniques": 4
   },
   "2026-12-13": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-12-14": {
+   "count": 16,
+   "uniques": 9
+  },
+  "2026-12-15": {
    "count": 4,
    "uniques": 3
   }
@@ -1395,34 +1403,30 @@
   "2026-12-13": {
    "count": 0,
    "uniques": 0
-  }
- },
- "last_window": {
-  "fetched_at": "2026-12-15T14:00:02+00:00",
-  "clones_total": 108,
-  "clones_uniques": 56,
-  "views_total": 28,
-  "views_uniques": 5
- },
- "latest_referrers": [
-  {
-   "referrer": "github.com",
+  },
+  "2026-12-14": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-15": {
    "count": 1,
    "uniques": 1
   }
- ],
+ },
+ "last_window": {
+  "fetched_at": "2026-12-16T14:00:01+00:00",
+  "clones_total": 115,
+  "clones_uniques": 57,
+  "views_total": 20,
+  "views_uniques": 5
+ },
+ "latest_referrers": [],
  "latest_paths": [
   {
    "path": "/ghvhn/state-output-decoupling",
    "title": "Overview",
    "count": 11,
-   "uniques": 4
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
-   "title": "/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
-   "count": 3,
-   "uniques": 2
+   "uniques": 5
   },
   {
    "path": "/ghvhn/state-output-decoupling/pulse",
@@ -1437,14 +1441,8 @@
    "uniques": 1
   },
   {
-   "path": "/ghvhn/state-output-decoupling/blob/1c968b7918cdcf23a9a675d267221797b075722e/traffic/snapshots.jsonl",
-   "title": "/blob/1c968b7918cdcf23a9a675d267221797b075722e/traffic/snapshots.jsonl",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/blob/main/lex",
-   "title": "/blob/main/lex",
+   "path": "/ghvhn/state-output-decoupling/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
+   "title": "/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
    "count": 1,
    "uniques": 1
   },
@@ -1455,20 +1453,26 @@
    "uniques": 1
   },
   {
-   "path": "/ghvhn/state-output-decoupling/commit/1c968b7918cdcf23a9a675d267221797b075722e",
-   "title": "/commit/1c968b7918cdcf23a9a675d267221797b075722e",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/commit/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5",
-   "title": "/commit/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5",
-   "count": 1,
-   "uniques": 1
-  },
-  {
    "path": "/ghvhn/state-output-decoupling/graphs/traffic",
    "title": "/graphs/traffic",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/network",
+   "title": "/network",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/pulls",
+   "title": "/pulls",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/ghvhn/state-output-decoupling/releases",
+   "title": "/releases",
    "count": 1,
    "uniques": 1
   }
