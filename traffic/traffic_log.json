@@ -1,6 +1,6 @@
 {
  "repo": "ghvhn/state-output-decoupling",
- "updated_at": "2026-12-17T14:00:02+00:00",
+ "updated_at": "2026-12-18T14:00:02+00:00",
  "clones_by_day": {
   "2026-06-23": {
    "count": 0,
@@ -709,6 +709,10 @@
   "2026-12-16": {
    "count": 25,
    "uniques": 16
+  },
+  "2026-12-17": {
+   "count": 6,
+   "uniques": 4
   }
  },
  "views_by_day": {
@@ -1419,22 +1423,32 @@
   "2026-12-16": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 3,
+   "uniques": 2
   }
  },
  "last_window": {
-  "fetched_at": "2026-12-17T14:00:02+00:00",
-  "clones_total": 122,
-  "clones_uniques": 61,
-  "views_total": 15,
-  "views_uniques": 4
+  "fetched_at": "2026-12-18T14:00:02+00:00",
+  "clones_total": 125,
+  "clones_uniques": 60,
+  "views_total": 16,
+  "views_uniques": 2
  },
- "latest_referrers": [],
+ "latest_referrers": [
+  {
+   "referrer": "github.com",
+   "count": 2,
+   "uniques": 1
+  }
+ ],
  "latest_paths": [
   {
    "path": "/ghvhn/state-output-decoupling",
    "title": "Overview",
-   "count": 10,
-   "uniques": 4
+   "count": 11,
+   "uniques": 2
   },
   {
    "path": "/ghvhn/state-output-decoupling/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
