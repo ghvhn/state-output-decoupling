@@ -1,6 +1,6 @@
 {
  "repo": "ghvhn/state-output-decoupling",
- "updated_at": "2026-12-24T14:00:02+00:00",
+ "updated_at": "2026-12-25T14:00:02+00:00",
  "clones_by_day": {
   "2026-06-23": {
    "count": 0,
@@ -737,6 +737,10 @@
   "2026-12-23": {
    "count": 4,
    "uniques": 4
+  },
+  "2026-12-24": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "views_by_day": {
@@ -1475,13 +1479,17 @@
   "2026-12-23": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "last_window": {
-  "fetched_at": "2026-12-24T14:00:02+00:00",
-  "clones_total": 191,
-  "clones_uniques": 80,
-  "views_total": 23,
+  "fetched_at": "2026-12-25T14:00:02+00:00",
+  "clones_total": 179,
+  "clones_uniques": 74,
+  "views_total": 14,
   "views_uniques": 3
  },
  "latest_referrers": [
@@ -1495,38 +1503,8 @@
   {
    "path": "/ghvhn/state-output-decoupling",
    "title": "Overview",
-   "count": 18,
+   "count": 14,
    "uniques": 3
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
-   "title": "/blob/ec6cecea21d4e7b7afbf3f9ee77b72786b8c95a5/traffic/snapshots.jsonl",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/branches",
-   "title": "/branches",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/graphs/traffic",
-   "title": "/graphs/traffic",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/pulls",
-   "title": "/pulls",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/ghvhn/state-output-decoupling/pulse",
-   "title": "/pulse",
-   "count": 1,
-   "uniques": 1
   }
  ]
 }
